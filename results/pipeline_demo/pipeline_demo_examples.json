@@ -1,32 +1,83 @@
 [
   {
     "example": "1_correct_attack",
-    "row_id": "110112",
     "true_label": "Mirai-greip_flood",
     "predicted_label": "Mirai-greip_flood",
     "confidence": 0.99,
-    "description": "A flood launched by devices infected with Mirai botnet malware, using GRE (Generic Routing Encapsulation) packets that carry IP packets inside. The target has to unwrap and handle each one, which wastes bandwidth and processing power. On the network it appears as a heavy stream of GRE traffic directed at a single target.",
-    "prompt": "You are helping a security analyst.\nA classifier looked at one network flow and predicted: Mirai-greip_flood (model confidence: 99.0%).\n\nDescription of this class from our knowledge base:\nA flood launched by devices infected with Mirai botnet malware, using GRE (Generic Routing Encapsulation) packets that carry IP packets inside. The target has to unwrap and handle each one, which wastes bandwidth and processing power. On the network it appears as a heavy stream of GRE traffic directed at a single target.\n\nWrite a short threat report for the analyst in 3 to 4 sentences. Use only the description above. Do not add facts,advice or recommendations that are not in it.",
-    "report": "The classifier identified the network flow as Mirai-greip_flood with 99.0% confidence. This attack involves devices infected with Mirai botnet malware sending GRE (Generic Routing Encapsulation) packets that carry IP packets inside. The heavy stream of GRE traffic directed at a single target wastes bandwidth and processing power as the target must unwrap and handle each packet."
+    "description": "[1] A flood launched by devices infected with Mirai botnet malware, using GRE (Generic Routing Encapsulation) packets that carry IP packets inside. The target has to unwrap and handle each one, which wastes bandwidth and processing power. On the network it appears as a heavy stream of GRE traffic directed at a single target.\n\n[2] Mirai GRE IP flooding is a denial-of-service activity in which devices infected with Mirai malware send large numbers of GRE packets containing IP packets. The receiving system must unwrap and process these encapsulated packets, consuming bandwidth and processing capacity. Excessive traffic can affect the target's normal operation. A typical network sign is a heavy stream of GRE packets directed toward one destination.\n\n[3] A Mirai GRE IP flood is launched when compromised devices transmit numerous Generic Routing Encapsulation packets carrying IP data. The receiving device needs to remove the outer encapsulation and handle the enclosed packets, using bandwidth and processing resources. The large traffic volume can overload the destination. In network records, this activity may appear as an unusually heavy stream of GRE packets sent toward one target.",
+    "prompt": "You are assisting a cybersecurity analyst.\n\nClassifier prediction: Mirai-greip_flood\nModel confidence: 99.0%\n\nRetrieved knowledge-base information:\n[1] A flood launched by devices infected with Mirai botnet malware, using GRE (Generic Routing Encapsulation) packets that carry IP packets inside. The target has to unwrap and handle each one, which wastes bandwidth and processing power. On the network it appears as a heavy stream of GRE traffic directed at a single target.\n\n[2] Mirai GRE IP flooding is a denial-of-service activity in which devices infected with Mirai malware send large numbers of GRE packets containing IP packets. The receiving system must unwrap and process these encapsulated packets, consuming bandwidth and processing capacity. Excessive traffic can affect the target's normal operation. A typical network sign is a heavy stream of GRE packets directed toward one destination.\n\n[3] A Mirai GRE IP flood is launched when compromised devices transmit numerous Generic Routing Encapsulation packets carrying IP data. The receiving device needs to remove the outer encapsulation and handle the enclosed packets, using bandwidth and processing resources. The large traffic volume can overload the destination. In network records, this activity may appear as an unusually heavy stream of GRE packets sent toward one target.\n\nWrite a short threat report in 3 to 4 sentences.\n\nInstructions:\n- Use only the retrieved knowledge-base information.\n- Do not invent attack characteristics or technical details.\n- Clearly describe the predicted class.\n- Do not treat model confidence as proof that an attack occurred.\n- Do not add unsupported advice or recommendations.\n- Use clear language suitable for a security analyst.",
+    "report": "[LLM NOT CONFIGURED]\nReport generation was not performed because no LLM provider or API key is configured.",
+    "retrieved": [
+      {
+        "id": "ciciot2023_Mirai-greip_flood_00",
+        "label": "Mirai-greip_flood",
+        "score": 0.714
+      },
+      {
+        "id": "ciciot2023_Mirai-greip_flood_01",
+        "label": "Mirai-greip_flood",
+        "score": 0.708
+      },
+      {
+        "id": "ciciot2023_Mirai-greip_flood_04",
+        "label": "Mirai-greip_flood",
+        "score": 0.696
+      }
+    ],
+    "baseline_description": "A flood launched by devices infected with Mirai botnet malware, using GRE (Generic Routing Encapsulation) packets that carry IP packets inside. The target has to unwrap and handle each one, which wastes bandwidth and processing power. On the network it appears as a heavy stream of GRE traffic directed at a single target."
   },
   {
     "example": "2_benign",
-    "row_id": "206245",
     "true_label": "BenignTraffic",
     "predicted_label": "BenignTraffic",
     "confidence": 0.97,
-    "description": "Normal, legitimate traffic produced by everyday device and user activity, such as web browsing, DNS lookups, media streaming and routine IoT device check-ins. It usually shows complete TCP handshakes, balanced request and response patterns, and moderate packet rates. It does not contain floods, scans or malicious payloads.",
-    "prompt": "You are helping a security analyst.\nA classifier looked at one network flow and predicted: BenignTraffic (model confidence: 97.0%).\n\nDescription of this class from our knowledge base:\nNormal, legitimate traffic produced by everyday device and user activity, such as web browsing, DNS lookups, media streaming and routine IoT device check-ins. It usually shows complete TCP handshakes, balanced request and response patterns, and moderate packet rates. It does not contain floods, scans or malicious payloads.\n\nWrite a short threat report for the analyst in 3 to 4 sentences. Use only the description above. Do not add facts,advice or recommendations that are not in it.",
-    "report": "The classifier identified the network flow as BenignTraffic with 97.0% confidence. This classification represents normal, legitimate activity such as web browsing, DNS lookups, media streaming, and routine IoT device check-ins. The traffic typically exhibits complete TCP handshakes, balanced request and response patterns, and moderate packet rates, without floods, scans, or malicious payloads."
+    "description": "[1] BenignTraffic describes communication that occurs during normal operation of a network. It can be generated by ordinary browsing, domain name requests, streaming services, and routine communication from connected devices. The packets generally follow expected patterns, with moderate transmission rates and balanced exchanges between communicating systems. There are no clear signs of flooding, host or port scanning, or harmful payload content that would indicate an attack.\n\n[2] Benign traffic refers to normal network communication generated by legitimate devices and users during everyday activities. Examples include web browsing, DNS lookups, media streaming, and routine IoT device check-ins. Such communication generally follows expected connection patterns, with balanced requests and responses and moderate traffic rates. It does not normally show the unusual packet volumes, scanning behaviour, or suspicious payload patterns associated with network attacks.\n\n[3] A distributed attack in which many sources send a very large number of UDP packets to a target, often to many different ports. Because UDP is connectionless, the target has to check each packet and may reply with ICMP unreachable messages, using up resources. On the network it appears as a heavy surge of UDP traffic aimed at a single host.",
+    "prompt": "You are assisting a cybersecurity analyst.\n\nClassifier prediction: BenignTraffic\nModel confidence: 97.0%\n\nRetrieved knowledge-base information:\n[1] BenignTraffic describes communication that occurs during normal operation of a network. It can be generated by ordinary browsing, domain name requests, streaming services, and routine communication from connected devices. The packets generally follow expected patterns, with moderate transmission rates and balanced exchanges between communicating systems. There are no clear signs of flooding, host or port scanning, or harmful payload content that would indicate an attack.\n\n[2] Benign traffic refers to normal network communication generated by legitimate devices and users during everyday activities. Examples include web browsing, DNS lookups, media streaming, and routine IoT device check-ins. Such communication generally follows expected connection patterns, with balanced requests and responses and moderate traffic rates. It does not normally show the unusual packet volumes, scanning behaviour, or suspicious payload patterns associated with network attacks.\n\n[3] A distributed attack in which many sources send a very large number of UDP packets to a target, often to many different ports. Because UDP is connectionless, the target has to check each packet and may reply with ICMP unreachable messages, using up resources. On the network it appears as a heavy surge of UDP traffic aimed at a single host.\n\nWrite a short threat report in 3 to 4 sentences.\n\nInstructions:\n- Use only the retrieved knowledge-base information.\n- Do not invent attack characteristics or technical details.\n- Clearly describe the predicted class.\n- Do not treat model confidence as proof that an attack occurred.\n- Do not add unsupported advice or recommendations.\n- Use clear language suitable for a security analyst.",
+    "report": "[LLM NOT CONFIGURED]\nReport generation was not performed because no LLM provider or API key is configured.",
+    "retrieved": [
+      {
+        "id": "ciciot2023_BenignTraffic_05",
+        "label": "BenignTraffic",
+        "score": 0.609
+      },
+      {
+        "id": "ciciot2023_BenignTraffic_01",
+        "label": "BenignTraffic",
+        "score": 0.379
+      },
+      {
+        "id": "ciciot2023_DDoS-UDP_Flood_00",
+        "label": "DDoS-UDP_Flood",
+        "score": 0.284
+      }
+    ],
+    "baseline_description": "Normal, legitimate traffic produced by everyday device and user activity, such as web browsing, DNS lookups, media streaming and routine IoT device check-ins. It usually shows complete TCP handshakes, balanced request and response patterns, and moderate packet rates. It does not contain floods, scans or malicious payloads."
   },
   {
     "example": "3_wrong_prediction",
-    "row_id": "36761",
     "true_label": "DNS_Spoofing",
     "predicted_label": "BenignTraffic",
     "confidence": 0.74,
-    "description": "Normal, legitimate traffic produced by everyday device and user activity, such as web browsing, DNS lookups, media streaming and routine IoT device check-ins. It usually shows complete TCP handshakes, balanced request and response patterns, and moderate packet rates. It does not contain floods, scans or malicious payloads.",
-    "prompt": "You are helping a security analyst.\nA classifier looked at one network flow and predicted: BenignTraffic (model confidence: 74.0%).\n\nDescription of this class from our knowledge base:\nNormal, legitimate traffic produced by everyday device and user activity, such as web browsing, DNS lookups, media streaming and routine IoT device check-ins. It usually shows complete TCP handshakes, balanced request and response patterns, and moderate packet rates. It does not contain floods, scans or malicious payloads.\n\nWrite a short threat report for the analyst in 3 to 4 sentences. Use only the description above. Do not add facts,advice or recommendations that are not in it.",
-    "report": "The classifier identified the network flow as BenignTraffic with 74.0% confidence. This classification represents normal, legitimate activity such as web browsing, DNS lookups, media streaming, and routine IoT device check-ins. The traffic typically exhibits complete TCP handshakes, balanced request and response patterns, and moderate packet rates, without floods, scans, or malicious payloads."
+    "description": "[1] BenignTraffic describes communication that occurs during normal operation of a network. It can be generated by ordinary browsing, domain name requests, streaming services, and routine communication from connected devices. The packets generally follow expected patterns, with moderate transmission rates and balanced exchanges between communicating systems. There are no clear signs of flooding, host or port scanning, or harmful payload content that would indicate an attack.\n\n[2] Benign traffic refers to normal network communication generated by legitimate devices and users during everyday activities. Examples include web browsing, DNS lookups, media streaming, and routine IoT device check-ins. Such communication generally follows expected connection patterns, with balanced requests and responses and moderate traffic rates. It does not normally show the unusual packet volumes, scanning behaviour, or suspicious payload patterns associated with network attacks.\n\n[3] A distributed attack in which many sources send a very large number of UDP packets to a target, often to many different ports. Because UDP is connectionless, the target has to check each packet and may reply with ICMP unreachable messages, using up resources. On the network it appears as a heavy surge of UDP traffic aimed at a single host.",
+    "prompt": "You are assisting a cybersecurity analyst.\n\nClassifier prediction: BenignTraffic\nModel confidence: 74.0%\n\nRetrieved knowledge-base information:\n[1] BenignTraffic describes communication that occurs during normal operation of a network. It can be generated by ordinary browsing, domain name requests, streaming services, and routine communication from connected devices. The packets generally follow expected patterns, with moderate transmission rates and balanced exchanges between communicating systems. There are no clear signs of flooding, host or port scanning, or harmful payload content that would indicate an attack.\n\n[2] Benign traffic refers to normal network communication generated by legitimate devices and users during everyday activities. Examples include web browsing, DNS lookups, media streaming, and routine IoT device check-ins. Such communication generally follows expected connection patterns, with balanced requests and responses and moderate traffic rates. It does not normally show the unusual packet volumes, scanning behaviour, or suspicious payload patterns associated with network attacks.\n\n[3] A distributed attack in which many sources send a very large number of UDP packets to a target, often to many different ports. Because UDP is connectionless, the target has to check each packet and may reply with ICMP unreachable messages, using up resources. On the network it appears as a heavy surge of UDP traffic aimed at a single host.\n\nWrite a short threat report in 3 to 4 sentences.\n\nInstructions:\n- Use only the retrieved knowledge-base information.\n- Do not invent attack characteristics or technical details.\n- Clearly describe the predicted class.\n- Do not treat model confidence as proof that an attack occurred.\n- Do not add unsupported advice or recommendations.\n- Use clear language suitable for a security analyst.",
+    "report": "[LLM NOT CONFIGURED]\nReport generation was not performed because no LLM provider or API key is configured.",
+    "retrieved": [
+      {
+        "id": "ciciot2023_BenignTraffic_05",
+        "label": "BenignTraffic",
+        "score": 0.609
+      },
+      {
+        "id": "ciciot2023_BenignTraffic_01",
+        "label": "BenignTraffic",
+        "score": 0.379
+      },
+      {
+        "id": "ciciot2023_DDoS-UDP_Flood_00",
+        "label": "DDoS-UDP_Flood",
+        "score": 0.284
+      }
+    ],
+    "baseline_description": "Normal, legitimate traffic produced by everyday device and user activity, such as web browsing, DNS lookups, media streaming and routine IoT device check-ins. It usually shows complete TCP handshakes, balanced request and response patterns, and moderate packet rates. It does not contain floods, scans or malicious payloads."
   }
 ]

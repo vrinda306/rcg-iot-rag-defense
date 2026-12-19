@@ -7,6 +7,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT))
 
 from src.retrieval.kb_lookup import get_description
+from src.retrieval.retrieve import retrieve
 from src.llm.report_generator import (
     build_report_prompt,
     generate_report,
@@ -81,8 +82,11 @@ def main(dataset):
         confidence = float(row["confidence"])
 
         # Retrieve the predicted class description from the KB.
-        kb_docs = get_description(predicted_label, dataset)
-
+        retrieved = retrieve(predicted_label, dataset, k=3)
+        kb_docs = "\n\n".join(
+            f"[{i}] {d['description']}" for i, d in enumerate(retrieved, 1)
+        )
+        baseline_description = get_description(predicted_label, dataset)
         # Construct the prompt.
         prompt = build_report_prompt(
             predicted_label,
@@ -115,6 +119,11 @@ def main(dataset):
             "description": kb_docs,
             "prompt": prompt,
             "report": report,
+            "retrieved": [
+                {"id": d.get("id"), "label": d["label"], "score": round(d["score"], 3)}
+                for d in retrieved
+            ],
+            "baseline_description": baseline_description,
         })
 
         print("=" * 60)

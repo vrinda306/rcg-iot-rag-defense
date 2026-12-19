@@ -1,7 +1,21 @@
-You are helping a security analyst.
-A classifier looked at one network flow and predicted: Normal (model confidence: 89.0%).
+You are assisting a cybersecurity analyst.
 
-Description of this class from our knowledge base:
-Ordinary, legitimate traffic from everyday operation of devices and applications, such as sensor readings, protocol messages between IoT components, web requests and DNS lookups. It generally shows regular communication patterns, complete connection handshakes and moderate traffic rates. It does not contain floods, scans or malicious payloads.
+Classifier prediction: Normal
+Model confidence: 89.0%
 
-Write a short threat report for the analyst in 3 to 4 sentences. Use only the description above. Do not add facts,advice or recommendations that are not in it.
+Retrieved knowledge-base information:
+[1] Legitimate network activity produced by regularly functioning devices and applications is classified as normal traffic. It may include periodic sensor updates, communication between IoT components, ordinary website requests and domain name lookups. Such communication usually has consistent patterns, properly established connections and reasonable traffic volumes. Unlike harmful network activity, it does not exhibit flooding, scanning or suspicious malicious content.
+
+[2] Normal traffic consists of expected data exchanges that occur when IoT devices and their associated applications operate as intended. Sensor measurements, protocol communications, web requests and DNS resolution are common examples. These exchanges generally maintain regular patterns and complete the required connection establishment process. Their traffic volume is usually moderate, without unusual floods, reconnaissance scans or harmful payloads.
+
+[3] Expected communication between IoT devices and applications falls under the normal traffic category. This includes routine sensor updates, protocol messages, requests to web services and DNS queries. The exchanges typically follow consistent patterns, establish connections correctly and generate moderate amounts of network activity. There are no signs of excessive traffic floods, attempts to scan systems or malicious content within the communication.
+
+Write a short threat report in 3 to 4 sentences.
+
+Instructions:
+- Use only the retrieved knowledge-base information.
+- Do not invent attack characteristics or technical details.
+- Clearly describe the predicted class.
+- Do not treat model confidence as proof that an attack occurred.
+- Do not add unsupported advice or recommendations.
+- Use clear language suitable for a security analyst.

@@ -239,8 +239,8 @@ models/checkpoints/
 data/*.parquet
 
 data/processed/
-models/
 data/raw/
 data/processed/
-models/
+models/*
+!models/demo/
 .venv/

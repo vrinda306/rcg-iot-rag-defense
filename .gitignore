@@ -241,8 +241,8 @@ results/pipeline_demo*/*_generated_report.txt
 data/*.parquet
 
 data/processed/
-models/
 data/raw/
 data/processed/
-models/
+models/*
+!models/demo/
 .venv/

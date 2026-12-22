@@ -9,4 +9,4 @@ In `results/pipeline_demo*/pipeline_demo_examples.json`, `row_id` is copied from
 
 Run `python src/llm/run_demo.py <dataset>`, paste each `example_N_<name>_prompt.txt` into the LLM, and save the reply as `example_N_<name>_report.txt` in the same folder. `example_N_<name>_generated_report.txt` is rewritten on every run and is not committed.
 
-Record for the committed reports: AI used = [to be filled], date = [to be filled]. Prompts are the committed `_prompt.txt` files, pasted unchanged.
+Record for the committed reports: AI used = ChatGPT Classic, date = 21 December 2026. Prompts are the committed `_prompt.txt` files, pasted unchanged.

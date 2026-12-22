@@ -1,0 +1,38 @@
+{
+  "test_set": "eval/test_set_50.csv",
+  "retrieval_k": 3,
+  "note": "classifier_agreement is high by design: the set includes 4 wrong predictions per dataset.",
+  "CICIoT2023": {
+    "n_samples": 25,
+    "classifier_correct": 21,
+    "classifier_agreement_pct": 84.0,
+    "retrieval_top1_hits": 25,
+    "retrieval_top1_pct": 100.0,
+    "retrieval_top3_hits": 25,
+    "retrieval_top3_pct": 100.0,
+    "mean_top1_score": 0.6399,
+    "retrieval_misses": []
+  },
+  "Edge-IIoTset": {
+    "n_samples": 25,
+    "classifier_correct": 21,
+    "classifier_agreement_pct": 84.0,
+    "retrieval_top1_hits": 25,
+    "retrieval_top1_pct": 100.0,
+    "retrieval_top3_hits": 25,
+    "retrieval_top3_pct": 100.0,
+    "mean_top1_score": 0.6193,
+    "retrieval_misses": []
+  },
+  "overall": {
+    "n_samples": 50,
+    "classifier_correct": 42,
+    "classifier_agreement_pct": 84.0,
+    "retrieval_top1_hits": 50,
+    "retrieval_top1_pct": 100.0,
+    "retrieval_top3_hits": 50,
+    "retrieval_top3_pct": 100.0,
+    "mean_top1_score": 0.6296,
+    "retrieval_misses": []
+  }
+}

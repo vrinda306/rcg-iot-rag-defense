@@ -1,2 +1,1 @@
-
 The classifier predicted DDoS_ICMP with 100.0% confidence. This attack involves a coordinated flood of ICMP packets, commonly echo requests (ping messages), originating from multiple source systems and directed toward a single target. The target may experience increased network bandwidth and CPU resource consumption while processing incoming packets and generating responses. Network monitoring may reveal an unusually high volume of ICMP packets arriving at the same destination from numerous source addresses.

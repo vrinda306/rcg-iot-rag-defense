@@ -1,0 +1,67 @@
+{
+  "n_docs": 204,
+  "n_classes": 34,
+  "docs_nearest_own_centroid": 201,
+  "nearest_own_centroid_pct": 98.5,
+  "misassigned_docs": [
+    {
+      "id": "ciciot2023_DDoS-HTTP_Flood_00",
+      "label": "DDoS-HTTP_Flood",
+      "nearest_centroid": "DoS-HTTP_Flood"
+    },
+    {
+      "id": "ciciot2023_DDoS-SlowLoris_00",
+      "label": "DDoS-SlowLoris",
+      "nearest_centroid": "DoS-HTTP_Flood"
+    },
+    {
+      "id": "ciciot2023_DDoS-SlowLoris_02",
+      "label": "DDoS-SlowLoris",
+      "nearest_centroid": "DoS-HTTP_Flood"
+    }
+  ],
+  "most_similar_centroid_pairs": [
+    {
+      "cos": 0.973,
+      "a": "Mirai-greeth_flood",
+      "b": "Mirai-greip_flood"
+    },
+    {
+      "cos": 0.967,
+      "a": "DDoS-SYN_Flood",
+      "b": "DoS-SYN_Flood"
+    },
+    {
+      "cos": 0.966,
+      "a": "DDoS-TCP_Flood",
+      "b": "DoS-TCP_Flood"
+    },
+    {
+      "cos": 0.963,
+      "a": "DDoS-UDP_Flood",
+      "b": "DoS-UDP_Flood"
+    },
+    {
+      "cos": 0.933,
+      "a": "DDoS-HTTP_Flood",
+      "b": "DoS-HTTP_Flood"
+    },
+    {
+      "cos": 0.881,
+      "a": "DDoS-UDP_Fragmentation",
+      "b": "DoS-UDP_Flood"
+    },
+    {
+      "cos": 0.838,
+      "a": "DDoS-UDP_Flood",
+      "b": "DDoS-UDP_Fragmentation"
+    },
+    {
+      "cos": 0.833,
+      "a": "DDoS-ACK_Fragmentation",
+      "b": "DDoS-TCP_Flood"
+    }
+  ],
+  "classes_with_one_doc": [],
+  "note": "centroids are built from the same docs, so this check is optimistic"
+}

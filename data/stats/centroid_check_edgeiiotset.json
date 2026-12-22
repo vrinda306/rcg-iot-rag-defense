@@ -1,0 +1,51 @@
+{
+  "n_docs": 90,
+  "n_classes": 15,
+  "docs_nearest_own_centroid": 90,
+  "nearest_own_centroid_pct": 100.0,
+  "misassigned_docs": [],
+  "most_similar_centroid_pairs": [
+    {
+      "cos": 0.802,
+      "a": "Port_Scanning",
+      "b": "Vulnerability_scanner"
+    },
+    {
+      "cos": 0.792,
+      "a": "DDoS_HTTP",
+      "b": "DDoS_TCP"
+    },
+    {
+      "cos": 0.763,
+      "a": "OS_Fingerprinting",
+      "b": "Port_Scanning"
+    },
+    {
+      "cos": 0.757,
+      "a": "DDoS_TCP",
+      "b": "DDoS_UDP"
+    },
+    {
+      "cos": 0.747,
+      "a": "DDoS_ICMP",
+      "b": "DDoS_UDP"
+    },
+    {
+      "cos": 0.737,
+      "a": "OS_Fingerprinting",
+      "b": "Vulnerability_scanner"
+    },
+    {
+      "cos": 0.717,
+      "a": "DDoS_ICMP",
+      "b": "DDoS_TCP"
+    },
+    {
+      "cos": 0.695,
+      "a": "DDoS_HTTP",
+      "b": "DDoS_ICMP"
+    }
+  ],
+  "classes_with_one_doc": [],
+  "note": "centroids are built from the same docs, so this check is optimistic"
+}

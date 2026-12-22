@@ -1,0 +1,16 @@
+true_label,predicted_label,correct
+Backdoor,Backdoor,1
+DDoS_HTTP,DDoS_TCP,0
+DDoS_ICMP,DDoS_TCP,0
+DDoS_TCP,DDoS_TCP,1
+DDoS_UDP,DDoS_TCP,0
+MITM,MITM,1
+Normal,DDoS_TCP,0
+OS_Fingerprinting,Vulnerability_scanner,0
+Password,Password,1
+Port_Scanning,Vulnerability_scanner,0
+Ransomware,Ransomware,1
+SQL_injection,SQL_injection,1
+Uploading,Ransomware,0
+Vulnerability_scanner,Vulnerability_scanner,1
+XSS,XSS,1

@@ -1,0 +1,141 @@
+{
+  "dataset": "edgeiiotset",
+  "model": "distilbert-base-uncased",
+  "seed": 42,
+  "epochs": 3,
+  "device": "CPU",
+  "n_classes": 15,
+  "n_train": 75,
+  "n_test": 15,
+  "training_seconds": 62.37,
+  "metrics": {
+    "accuracy": 0.5333333333333333,
+    "macro_precision": 0.4022222222222222,
+    "macro_recall": 0.5333333333333333,
+    "macro_f1": 0.43333333333333335
+  },
+  "per_class_report": {
+    "Backdoor": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "DDoS_HTTP": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "DDoS_ICMP": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "DDoS_TCP": {
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1-score": 0.3333333333333333,
+      "support": 1.0
+    },
+    "DDoS_UDP": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "MITM": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Normal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "OS_Fingerprinting": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Password": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Port_Scanning": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Ransomware": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 1.0
+    },
+    "SQL_injection": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Uploading": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Vulnerability_scanner": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.5,
+      "support": 1.0
+    },
+    "XSS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 0.5333333333333333,
+    "macro avg": {
+      "precision": 0.4022222222222222,
+      "recall": 0.5333333333333333,
+      "f1-score": 0.43333333333333335,
+      "support": 15.0
+    },
+    "weighted avg": {
+      "precision": 0.4022222222222222,
+      "recall": 0.5333333333333333,
+      "f1-score": 0.43333333333333335,
+      "support": 15.0
+    }
+  },
+  "labels": [
+    "Backdoor",
+    "DDoS_HTTP",
+    "DDoS_ICMP",
+    "DDoS_TCP",
+    "DDoS_UDP",
+    "MITM",
+    "Normal",
+    "OS_Fingerprinting",
+    "Password",
+    "Port_Scanning",
+    "Ransomware",
+    "SQL_injection",
+    "Uploading",
+    "Vulnerability_scanner",
+    "XSS"
+  ],
+  "split": "Original KB description + paraphrases 1-4 for training; paraphrase 5 per class for testing.",
+  "limitation": "Small curated held-out paraphrase set. Metrics do not establish generalization to unseen real-world descriptions or network traffic."
+}

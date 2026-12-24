@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "ciciot2023",
+    "n_documents": 34,
+    "n_classes": 34,
+    "mean_positive_similarity": 0.8339739371748531,
+    "mean_negative_similarity": 0.7582824931425207,
+    "mean_similarity_margin": 0.07569144403233248,
+    "roc_auc": 0.7698961937716263,
+    "pairwise_detection_rate_pct": 73.53,
+    "nearest_centroid_accuracy_pct": 73.53,
+    "note": "Controlled synthetic relabeling experiment. Each evaluated original document is excluded from its own class centroid. Other documents, including paraphrases, remain in the centroid calculation. Negative examples use the most similar incorrect class. Pairwise detection rate and nearest-centroid accuracy are equivalent in this setup. Results are not real-world poisoning detection accuracy."
+  },
+  {
+    "dataset": "edgeiiotset",
+    "n_documents": 15,
+    "n_classes": 15,
+    "mean_positive_similarity": 0.8648417830467224,
+    "mean_negative_similarity": 0.6718196034431457,
+    "mean_similarity_margin": 0.19302217960357665,
+    "roc_auc": 0.9777777777777779,
+    "pairwise_detection_rate_pct": 93.33,
+    "nearest_centroid_accuracy_pct": 93.33,
+    "note": "Controlled synthetic relabeling experiment. Each evaluated original document is excluded from its own class centroid. Other documents, including paraphrases, remain in the centroid calculation. Negative examples use the most similar incorrect class. Pairwise detection rate and nearest-centroid accuracy are equivalent in this setup. Results are not real-world poisoning detection accuracy."
+  }
+]

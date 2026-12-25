@@ -2,17 +2,168 @@
   "dataset": "edgeiiotset",
   "model": "distilbert-base-uncased",
   "seed": 42,
-  "epochs": 3,
+  "epochs": 20,
+  "training_log_history": [
+    {
+      "loss": 2.7115,
+      "grad_norm": 6.200739860534668,
+      "learning_rate": 1.9052631578947368e-05,
+      "epoch": 1.0,
+      "step": 19
+    },
+    {
+      "loss": 2.5684,
+      "grad_norm": 7.03885555267334,
+      "learning_rate": 1.805263157894737e-05,
+      "epoch": 2.0,
+      "step": 38
+    },
+    {
+      "loss": 2.3484,
+      "grad_norm": 7.0924553871154785,
+      "learning_rate": 1.705263157894737e-05,
+      "epoch": 3.0,
+      "step": 57
+    },
+    {
+      "loss": 2.0591,
+      "grad_norm": 7.826560020446777,
+      "learning_rate": 1.605263157894737e-05,
+      "epoch": 4.0,
+      "step": 76
+    },
+    {
+      "loss": 1.7438,
+      "grad_norm": 8.299421310424805,
+      "learning_rate": 1.505263157894737e-05,
+      "epoch": 5.0,
+      "step": 95
+    },
+    {
+      "loss": 1.4959,
+      "grad_norm": 8.296812057495117,
+      "learning_rate": 1.4052631578947368e-05,
+      "epoch": 6.0,
+      "step": 114
+    },
+    {
+      "loss": 1.2807,
+      "grad_norm": 8.161733627319336,
+      "learning_rate": 1.305263157894737e-05,
+      "epoch": 7.0,
+      "step": 133
+    },
+    {
+      "loss": 1.0795,
+      "grad_norm": 6.568605899810791,
+      "learning_rate": 1.2052631578947369e-05,
+      "epoch": 8.0,
+      "step": 152
+    },
+    {
+      "loss": 0.9225,
+      "grad_norm": 5.932285785675049,
+      "learning_rate": 1.105263157894737e-05,
+      "epoch": 9.0,
+      "step": 171
+    },
+    {
+      "loss": 0.8028,
+      "grad_norm": 6.040772438049316,
+      "learning_rate": 1.005263157894737e-05,
+      "epoch": 10.0,
+      "step": 190
+    },
+    {
+      "loss": 0.7025,
+      "grad_norm": 5.351099014282227,
+      "learning_rate": 9.05263157894737e-06,
+      "epoch": 11.0,
+      "step": 209
+    },
+    {
+      "loss": 0.6143,
+      "grad_norm": 4.691708087921143,
+      "learning_rate": 8.052631578947368e-06,
+      "epoch": 12.0,
+      "step": 228
+    },
+    {
+      "loss": 0.5644,
+      "grad_norm": 4.524056434631348,
+      "learning_rate": 7.052631578947369e-06,
+      "epoch": 13.0,
+      "step": 247
+    },
+    {
+      "loss": 0.5025,
+      "grad_norm": 4.18035364151001,
+      "learning_rate": 6.0526315789473685e-06,
+      "epoch": 14.0,
+      "step": 266
+    },
+    {
+      "loss": 0.4606,
+      "grad_norm": 4.284662246704102,
+      "learning_rate": 5.052631578947369e-06,
+      "epoch": 15.0,
+      "step": 285
+    },
+    {
+      "loss": 0.4326,
+      "grad_norm": 3.6737563610076904,
+      "learning_rate": 4.052631578947368e-06,
+      "epoch": 16.0,
+      "step": 304
+    },
+    {
+      "loss": 0.4169,
+      "grad_norm": 3.837946891784668,
+      "learning_rate": 3.052631578947369e-06,
+      "epoch": 17.0,
+      "step": 323
+    },
+    {
+      "loss": 0.3882,
+      "grad_norm": 3.6160988807678223,
+      "learning_rate": 2.0526315789473687e-06,
+      "epoch": 18.0,
+      "step": 342
+    },
+    {
+      "loss": 0.382,
+      "grad_norm": 3.32246470451355,
+      "learning_rate": 1.0526315789473685e-06,
+      "epoch": 19.0,
+      "step": 361
+    },
+    {
+      "loss": 0.3595,
+      "grad_norm": 3.8961410522460938,
+      "learning_rate": 5.263157894736842e-08,
+      "epoch": 20.0,
+      "step": 380
+    },
+    {
+      "train_runtime": 653.6596,
+      "train_samples_per_second": 2.295,
+      "train_steps_per_second": 0.581,
+      "total_flos": 74530186560000.0,
+      "train_loss": 1.0918059436898482,
+      "epoch": 20.0,
+      "step": 380
+    }
+  ],
   "device": "CPU",
   "n_classes": 15,
   "n_train": 75,
   "n_test": 15,
-  "training_seconds": 62.37,
+  "training_seconds": 653.9,
   "metrics": {
-    "accuracy": 0.5333333333333333,
-    "macro_precision": 0.4022222222222222,
-    "macro_recall": 0.5333333333333333,
-    "macro_f1": 0.43333333333333335
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0
   },
   "per_class_report": {
     "Backdoor": {
@@ -22,27 +173,27 @@
       "support": 1.0
     },
     "DDoS_HTTP": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1-score": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "DDoS_ICMP": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1-score": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "DDoS_TCP": {
-      "precision": 0.2,
+      "precision": 1.0,
       "recall": 1.0,
-      "f1-score": 0.3333333333333333,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "DDoS_UDP": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1-score": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "MITM": {
@@ -52,15 +203,15 @@
       "support": 1.0
     },
     "Normal": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1-score": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "OS_Fingerprinting": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1-score": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "Password": {
@@ -70,15 +221,15 @@
       "support": 1.0
     },
     "Port_Scanning": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1-score": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "Ransomware": {
-      "precision": 0.5,
+      "precision": 1.0,
       "recall": 1.0,
-      "f1-score": 0.6666666666666666,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "SQL_injection": {
@@ -88,15 +239,15 @@
       "support": 1.0
     },
     "Uploading": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1-score": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "Vulnerability_scanner": {
-      "precision": 0.3333333333333333,
+      "precision": 1.0,
       "recall": 1.0,
-      "f1-score": 0.5,
+      "f1-score": 1.0,
       "support": 1.0
     },
     "XSS": {
@@ -105,17 +256,17 @@
       "f1-score": 1.0,
       "support": 1.0
     },
-    "accuracy": 0.5333333333333333,
+    "accuracy": 1.0,
     "macro avg": {
-      "precision": 0.4022222222222222,
-      "recall": 0.5333333333333333,
-      "f1-score": 0.43333333333333335,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
       "support": 15.0
     },
     "weighted avg": {
-      "precision": 0.4022222222222222,
-      "recall": 0.5333333333333333,
-      "f1-score": 0.43333333333333335,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
       "support": 15.0
     }
   },

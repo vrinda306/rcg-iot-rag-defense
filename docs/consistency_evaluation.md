@@ -36,9 +36,11 @@ For each class, a centroid is calculated by averaging the embeddings of its orig
 
 The resulting centroid is normalized to unit length.
 
-For each evaluated original document, that document is excluded from its own class centroid to avoid direct self-similarity bias.
+For each evaluated original document, only that original document is excluded from its own class centroid. Its five associated paraphrases remain in the centroid calculation.
 
-Other documents, including paraphrases, remain in the centroid calculation.
+Consequently, the true-class centroid contains five paraphrases derived from the evaluated original, whereas each incorrect-class centroid contains the original description and its five paraphrases (six documents in total).
+
+This creates an asymmetry in the centroid construction. Since the evaluated document's paraphrases remain in its true-class centroid, the evaluation does not represent fully independent leave-one-out generalisation. The resulting consistency scores should therefore be interpreted as potentially optimistic estimates of KB semantic separability.
 
 ### 3.3 Similarity Calculation
 
@@ -164,7 +166,7 @@ These findings suggest that class descriptions and paraphrases should preserve d
 2. The experiment evaluates KB descriptions rather than real network traffic samples.
 3. The negative examples are selected as the most similar incorrect class, making the evaluation a hard-negative comparison.
 4. Paraphrases are included in centroid construction and are not independently evaluated.
-5. The evaluated documents and centroid construction data are not fully independent because the other class documents and paraphrases come from the same curated KB.
+5. The evaluation has an asymmetric centroid construction. For each evaluated original document, its five associated paraphrases remain in its true-class centroid, while incorrect-class centroids contain all six documents (one original and five paraphrases). Since these paraphrases originate from the evaluated document, the results may overestimate KB semantic separability and should not be interpreted as independent leave-one-out generalisation performance.
 6. ROC-AUC values should not be interpreted as real-world attack detection or poisoning detection accuracy.
 7. No universal similarity threshold is established by this experiment.
 

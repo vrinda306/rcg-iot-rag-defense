@@ -394,6 +394,7 @@ def train_and_evaluate(dataset_name, epochs=3):
         "model": MODEL_NAME,
         "seed": SEED,
         "epochs": epochs,
+        "training_log_history": trainer.state.log_history,
         "device": device,
         "n_classes": len(labels),
         "n_train": len(train_records),

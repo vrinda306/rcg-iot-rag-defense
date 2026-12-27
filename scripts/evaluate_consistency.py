@@ -225,13 +225,18 @@ def evaluate_dataset(dataset, model):
         ),
 
         "note": (
-            "Controlled synthetic relabeling experiment. Each evaluated "
-            "original document is excluded from its own class centroid. "
-            "Other documents, including paraphrases, remain in the "
-            "centroid calculation. Negative examples use the most "
-            "similar incorrect class. Pairwise detection rate and "
-            "nearest-centroid accuracy are equivalent in this setup. "
-            "Results are not real-world poisoning detection accuracy."
+            "Controlled synthetic relabeling experiment. For each "
+            "evaluated original document, only that original is excluded "
+            "from its true-class centroid; its five associated paraphrases remain. "
+            "Therefore, the true-class centroid contains five documents, "
+            "while each incorrect-class centroid contains six documents. "
+            "This asymmetric construction may produce optimistic upper-bound "
+            "estimates of KB semantic separability and does not represent "
+            "independent leave-one-out generalisation. "
+            "Negative examples use the most similar incorrect class. "
+            "Pairwise detection rate and nearest-centroid accuracy are "
+            "equivalent in this setup. Results are not real-world poisoning "
+            "detection accuracy."
         )
     }
 

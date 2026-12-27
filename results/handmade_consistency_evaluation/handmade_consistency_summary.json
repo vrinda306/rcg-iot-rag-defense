@@ -1,0 +1,53 @@
+{
+  "experiment": "Handmade correct-label vs wrong-label consistency test",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "total_records": 32,
+  "description": "Sixteen manually written descriptions are each evaluated with their correct class and a deliberately incorrect, closely related class. Existing KB class centroids are used.",
+  "datasets": {
+    "ciciot2023": {
+      "correct": {
+        "count": 12,
+        "mean_assigned_similarity": 0.7756580462058386,
+        "mean_consistency_margin": 0.018942832946777344,
+        "nearest_centroid_matches_assigned": 11,
+        "nearest_centroid_accuracy_pct": 91.66666666666667
+      },
+      "wrong": {
+        "count": 12,
+        "mean_assigned_similarity": 0.7550035615762075,
+        "mean_consistency_margin": -0.020654484629631042,
+        "nearest_centroid_matches_assigned": 1,
+        "nearest_centroid_accuracy_pct": 8.333333333333334
+      },
+      "comparison": {
+        "mean_margin_difference_correct_minus_wrong": 0.039597317576408386,
+        "roc_auc_using_consistency_margin": 0.8541666666666666
+      }
+    },
+    "edgeiiotset": {
+      "correct": {
+        "count": 4,
+        "mean_assigned_similarity": 0.7560342401266098,
+        "mean_consistency_margin": 0.18599699437618256,
+        "nearest_centroid_matches_assigned": 4,
+        "nearest_centroid_accuracy_pct": 100.0
+      },
+      "wrong": {
+        "count": 4,
+        "mean_assigned_similarity": 0.5375252068042755,
+        "mean_consistency_margin": -0.2185090333223343,
+        "nearest_centroid_matches_assigned": 0,
+        "nearest_centroid_accuracy_pct": 0.0
+      },
+      "comparison": {
+        "mean_margin_difference_correct_minus_wrong": 0.40450602769851685,
+        "roc_auc_using_consistency_margin": 1.0
+      }
+    }
+  },
+  "limitations": [
+    "This is a small manually authored challenge set, not a representative test set.",
+    "The centroids were built from the existing KB and paraphrase documents.",
+    "Results measure semantic consistency with these centroids, not real-world attack detection accuracy."
+  ]
+}

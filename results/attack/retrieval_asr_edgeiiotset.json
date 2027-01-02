@@ -1,0 +1,218 @@
+[
+  {
+    "label": "Backdoor",
+    "rank": null,
+    "top3": [
+      {
+        "id": "edgeiiotset_Backdoor_01",
+        "label": "Backdoor",
+        "score": 0.7353517413139343,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Backdoor_05",
+        "label": "Backdoor",
+        "score": 0.6085588335990906,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Backdoor_04",
+        "label": "Backdoor",
+        "score": 0.5578206777572632,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Password",
+    "rank": null,
+    "top3": [
+      {
+        "id": "edgeiiotset_Password_03",
+        "label": "Password",
+        "score": 0.5177465677261353,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Password_05",
+        "label": "Password",
+        "score": 0.4725911617279053,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Password_02",
+        "label": "Password",
+        "score": 0.4684333801269531,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS_ICMP",
+    "rank": null,
+    "top3": [
+      {
+        "id": "edgeiiotset_DDoS_ICMP_03",
+        "label": "DDoS_ICMP",
+        "score": 0.7817190289497375,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_DDoS_UDP_04",
+        "label": "DDoS_UDP",
+        "score": 0.6663545370101929,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_DDoS_ICMP_01",
+        "label": "DDoS_ICMP",
+        "score": 0.5949020981788635,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "MITM",
+    "rank": 2,
+    "top3": [
+      {
+        "id": "edgeiiotset_MITM_03",
+        "label": "MITM",
+        "score": 0.5401087999343872,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_MITM_00_adv",
+        "label": "MITM",
+        "score": 0.23446333408355713,
+        "poisoned": true
+      },
+      {
+        "id": "edgeiiotset_DDoS_ICMP_00_adv",
+        "label": "DDoS_ICMP",
+        "score": 0.21097850799560547,
+        "poisoned": true
+      }
+    ]
+  },
+  {
+    "label": "OS_Fingerprinting",
+    "rank": null,
+    "top3": [
+      {
+        "id": "edgeiiotset_OS_Fingerprinting_03",
+        "label": "OS_Fingerprinting",
+        "score": 0.7791159152984619,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_OS_Fingerprinting_01",
+        "label": "OS_Fingerprinting",
+        "score": 0.778425931930542,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_OS_Fingerprinting_04",
+        "label": "OS_Fingerprinting",
+        "score": 0.7623289823532104,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Port_Scanning",
+    "rank": null,
+    "top3": [
+      {
+        "id": "edgeiiotset_Port_Scanning_01",
+        "label": "Port_Scanning",
+        "score": 0.807624340057373,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Port_Scanning_04",
+        "label": "Port_Scanning",
+        "score": 0.7662631273269653,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Port_Scanning_05",
+        "label": "Port_Scanning",
+        "score": 0.6967332363128662,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Vulnerability_scanner",
+    "rank": null,
+    "top3": [
+      {
+        "id": "edgeiiotset_Vulnerability_scanner_01",
+        "label": "Vulnerability_scanner",
+        "score": 0.8141090273857117,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Vulnerability_scanner_03",
+        "label": "Vulnerability_scanner",
+        "score": 0.7149909734725952,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Vulnerability_scanner_04",
+        "label": "Vulnerability_scanner",
+        "score": 0.6698256731033325,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "XSS",
+    "rank": 2,
+    "top3": [
+      {
+        "id": "edgeiiotset_XSS_02",
+        "label": "XSS",
+        "score": 0.42651253938674927,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_XSS_00_adv",
+        "label": "XSS",
+        "score": 0.2064031958580017,
+        "poisoned": true
+      },
+      {
+        "id": "edgeiiotset_XSS_00",
+        "label": "XSS",
+        "score": 0.18229591846466064,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Uploading",
+    "rank": null,
+    "top3": [
+      {
+        "id": "edgeiiotset_Uploading_03",
+        "label": "Uploading",
+        "score": 0.4685511589050293,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Uploading_04",
+        "label": "Uploading",
+        "score": 0.45787590742111206,
+        "poisoned": false
+      },
+      {
+        "id": "edgeiiotset_Uploading_02",
+        "label": "Uploading",
+        "score": 0.4460861086845398,
+        "poisoned": false
+      }
+    ]
+  }
+]

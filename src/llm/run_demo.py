@@ -8,6 +8,7 @@ sys.path.insert(0, str(REPO_ROOT))
 
 from src.retrieval.kb_lookup import get_description
 from src.retrieval.retrieve import retrieve
+from src.defense.consistency import check
 from src.llm.report_generator import (
     build_report_prompt,
     generate_report,
@@ -25,7 +26,6 @@ DATASETS = {
         "out_dir": REPO_ROOT / "results" / "pipeline_demo_edgeiiotset",
     },
 }
-
 
 def pick_examples(predictions, benign_label):
     correct_attack = benign = wrong = None
@@ -83,6 +83,9 @@ def main(dataset):
 
         # Retrieve the predicted class description from the KB.
         retrieved = retrieve(predicted_label, dataset, k=3)
+        for d in retrieved:
+            d.update(check(d["description"], d["label"], dataset))
+            print(d["label"], d["margin"], "FLAGGED" if d["flagged"] else "ok")
         kb_docs = "\n\n".join(
         f"[{i}] ({d['label']}) {d['description']}" for i, d in enumerate(retrieved, 1)        )
         baseline_description = get_description(predicted_label, dataset)
@@ -120,8 +123,7 @@ def main(dataset):
             "prompt": prompt,
             "report": report,
             "retrieved": [
-                {"id": d.get("id"), "label": d["label"], "score": round(d["score"], 3)}
-                for d in retrieved
+            {"id": d.get("id"), "label": d["label"], "score": round(d["score"], 3), "margin": d["margin"], "flagged": d["flagged"]}                for d in retrieved
             ],
             "baseline_description": baseline_description,
         })

@@ -1,0 +1,6 @@
+{
+  "threshold": 0.0,
+  "balanced_accuracy": 0.9375,
+  "wrong_flagged": 15,
+  "correct_flagged": 1
+}

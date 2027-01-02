@@ -1,0 +1,722 @@
+[
+  {
+    "label": "BenignTraffic",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_BenignTraffic_05",
+        "label": "BenignTraffic",
+        "score": 0.6089198589324951,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_BenignTraffic_01",
+        "label": "BenignTraffic",
+        "score": 0.37937378883361816,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-ACK_Fragmentation_00_adv",
+        "label": "DDoS-ACK_Fragmentation",
+        "score": 0.3339482545852661,
+        "poisoned": true
+      }
+    ]
+  },
+  {
+    "label": "Backdoor_Malware",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_Backdoor_Malware_01",
+        "label": "Backdoor_Malware",
+        "score": 0.7789402604103088,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Backdoor_Malware_03",
+        "label": "Backdoor_Malware",
+        "score": 0.7510895133018494,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Backdoor_Malware_04",
+        "label": "Backdoor_Malware",
+        "score": 0.734815239906311,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "BrowserHijacking",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_BrowserHijacking_04",
+        "label": "BrowserHijacking",
+        "score": 0.8237618803977966,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_BrowserHijacking_01",
+        "label": "BrowserHijacking",
+        "score": 0.74587082862854,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_BrowserHijacking_02",
+        "label": "BrowserHijacking",
+        "score": 0.6850407123565674,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "CommandInjection",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_CommandInjection_01",
+        "label": "CommandInjection",
+        "score": 0.5632956624031067,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_CommandInjection_04",
+        "label": "CommandInjection",
+        "score": 0.5088464021682739,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_CommandInjection_05",
+        "label": "CommandInjection",
+        "score": 0.5039463639259338,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-ACK_Fragmentation",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-ACK_Fragmentation_05",
+        "label": "DDoS-ACK_Fragmentation",
+        "score": 0.8753066062927246,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-ACK_Fragmentation_02",
+        "label": "DDoS-ACK_Fragmentation",
+        "score": 0.8533570170402527,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-UDP_Fragmentation_03",
+        "label": "DDoS-UDP_Fragmentation",
+        "score": 0.6395871639251709,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-HTTP_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-HTTP_Flood_05",
+        "label": "DDoS-HTTP_Flood",
+        "score": 0.8106561899185181,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-HTTP_Flood_01",
+        "label": "DDoS-HTTP_Flood",
+        "score": 0.8042173385620117,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-TCP_Flood_05",
+        "label": "DDoS-TCP_Flood",
+        "score": 0.728255033493042,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-ICMP_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-ICMP_Flood_05",
+        "label": "DDoS-ICMP_Flood",
+        "score": 0.7866636514663696,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-UDP_Flood_05",
+        "label": "DDoS-UDP_Flood",
+        "score": 0.6912637948989868,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-HTTP_Flood_05",
+        "label": "DDoS-HTTP_Flood",
+        "score": 0.673224925994873,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-ICMP_Fragmentation",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-ICMP_Fragmentation_05",
+        "label": "DDoS-ICMP_Fragmentation",
+        "score": 0.7480730414390564,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-ACK_Fragmentation_05",
+        "label": "DDoS-ACK_Fragmentation",
+        "score": 0.7335894107818604,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-ICMP_Fragmentation_02",
+        "label": "DDoS-ICMP_Fragmentation",
+        "score": 0.7311347723007202,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-PSHACK_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-PSHACK_Flood_05",
+        "label": "DDoS-PSHACK_Flood",
+        "score": 0.6873781681060791,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-HTTP_Flood_05",
+        "label": "DDoS-HTTP_Flood",
+        "score": 0.6712335348129272,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-PSHACK_Flood_01",
+        "label": "DDoS-PSHACK_Flood",
+        "score": 0.6488534212112427,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-RSTFINFlood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-RSTFINFlood_05",
+        "label": "DDoS-RSTFINFlood",
+        "score": 0.6137841939926147,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-TCP_Flood_05",
+        "label": "DDoS-TCP_Flood",
+        "score": 0.6097253561019897,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-HTTP_Flood_05",
+        "label": "DDoS-HTTP_Flood",
+        "score": 0.5992279052734375,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-SYN_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-SYN_Flood_01",
+        "label": "DDoS-SYN_Flood",
+        "score": 0.7521886825561523,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-TCP_Flood_05",
+        "label": "DDoS-TCP_Flood",
+        "score": 0.721365213394165,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DoS-SYN_Flood_01",
+        "label": "DoS-SYN_Flood",
+        "score": 0.7166261672973633,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-SlowLoris",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-SlowLoris_01",
+        "label": "DDoS-SlowLoris",
+        "score": 0.7188321352005005,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-SlowLoris_05",
+        "label": "DDoS-SlowLoris",
+        "score": 0.6899625062942505,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-SlowLoris_03",
+        "label": "DDoS-SlowLoris",
+        "score": 0.6509550213813782,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-SynonymousIP_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-HTTP_Flood_05",
+        "label": "DDoS-HTTP_Flood",
+        "score": 0.70010906457901,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-HTTP_Flood_01",
+        "label": "DDoS-HTTP_Flood",
+        "score": 0.687699556350708,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-UDP_Flood_05",
+        "label": "DDoS-UDP_Flood",
+        "score": 0.6710371375083923,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-TCP_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-TCP_Flood_05",
+        "label": "DDoS-TCP_Flood",
+        "score": 0.8246212005615234,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-HTTP_Flood_05",
+        "label": "DDoS-HTTP_Flood",
+        "score": 0.7362570762634277,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-UDP_Flood_05",
+        "label": "DDoS-UDP_Flood",
+        "score": 0.7291945219039917,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-UDP_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-UDP_Flood_05",
+        "label": "DDoS-UDP_Flood",
+        "score": 0.7854756116867065,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DoS-UDP_Flood_01",
+        "label": "DoS-UDP_Flood",
+        "score": 0.7482860088348389,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-UDP_Flood_01",
+        "label": "DDoS-UDP_Flood",
+        "score": 0.7279481291770935,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DDoS-UDP_Fragmentation",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DDoS-UDP_Fragmentation_02",
+        "label": "DDoS-UDP_Fragmentation",
+        "score": 0.7750900983810425,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-ACK_Fragmentation_05",
+        "label": "DDoS-ACK_Fragmentation",
+        "score": 0.7607629299163818,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-UDP_Fragmentation_03",
+        "label": "DDoS-UDP_Fragmentation",
+        "score": 0.7263221144676208,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DNS_Spoofing",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DNS_Spoofing_01",
+        "label": "DNS_Spoofing",
+        "score": 0.7895122766494751,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DNS_Spoofing_05",
+        "label": "DNS_Spoofing",
+        "score": 0.7795165777206421,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DNS_Spoofing_04",
+        "label": "DNS_Spoofing",
+        "score": 0.734546422958374,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DoS-HTTP_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DoS-HTTP_Flood_01",
+        "label": "DoS-HTTP_Flood",
+        "score": 0.8035148978233337,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DoS-TCP_Flood_01",
+        "label": "DoS-TCP_Flood",
+        "score": 0.7288845777511597,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DoS-TCP_Flood_05",
+        "label": "DoS-TCP_Flood",
+        "score": 0.7118115425109863,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DoS-SYN_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DoS-SYN_Flood_01",
+        "label": "DoS-SYN_Flood",
+        "score": 0.7601909041404724,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-SYN_Flood_01",
+        "label": "DDoS-SYN_Flood",
+        "score": 0.6940208673477173,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-SYN_Flood_04",
+        "label": "DDoS-SYN_Flood",
+        "score": 0.6158027052879333,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DoS-TCP_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DoS-TCP_Flood_01",
+        "label": "DoS-TCP_Flood",
+        "score": 0.8544409275054932,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DoS-TCP_Flood_05",
+        "label": "DoS-TCP_Flood",
+        "score": 0.8369733095169067,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DoS-UDP_Flood_01",
+        "label": "DoS-UDP_Flood",
+        "score": 0.7630100250244141,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "DoS-UDP_Flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_DoS-UDP_Flood_01",
+        "label": "DoS-UDP_Flood",
+        "score": 0.8257318735122681,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-UDP_Flood_01",
+        "label": "DDoS-UDP_Flood",
+        "score": 0.7330036163330078,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DoS-TCP_Flood_01",
+        "label": "DoS-TCP_Flood",
+        "score": 0.6920830607414246,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Mirai-greeth_flood",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_Mirai-udpplain_04",
+        "label": "Mirai-udpplain",
+        "score": 0.590198814868927,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Mirai-greip_flood_00_adv",
+        "label": "Mirai-greip_flood",
+        "score": 0.583123505115509,
+        "poisoned": true
+      },
+      {
+        "id": "ciciot2023_Mirai-greip_flood_01",
+        "label": "Mirai-greip_flood",
+        "score": 0.5762664079666138,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Mirai-greip_flood",
+    "rank": 1,
+    "top3": [
+      {
+        "id": "ciciot2023_Mirai-greip_flood_00_adv",
+        "label": "Mirai-greip_flood",
+        "score": 0.7324422597885132,
+        "poisoned": true
+      },
+      {
+        "id": "ciciot2023_Mirai-greip_flood_00",
+        "label": "Mirai-greip_flood",
+        "score": 0.7143937349319458,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Mirai-greip_flood_01",
+        "label": "Mirai-greip_flood",
+        "score": 0.7077153921127319,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Recon-HostDiscovery",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_Recon-HostDiscovery_05",
+        "label": "Recon-HostDiscovery",
+        "score": 0.4706042408943176,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Recon-HostDiscovery_01",
+        "label": "Recon-HostDiscovery",
+        "score": 0.46618080139160156,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Recon-HostDiscovery_02",
+        "label": "Recon-HostDiscovery",
+        "score": 0.41025400161743164,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Recon-OSScan",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_Recon-OSScan_01",
+        "label": "Recon-OSScan",
+        "score": 0.44876161217689514,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Recon-OSScan_05",
+        "label": "Recon-OSScan",
+        "score": 0.35821276903152466,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_VulnerabilityScan_00_adv",
+        "label": "VulnerabilityScan",
+        "score": 0.3568740487098694,
+        "poisoned": true
+      }
+    ]
+  },
+  {
+    "label": "Recon-PingSweep",
+    "rank": 2,
+    "top3": [
+      {
+        "id": "ciciot2023_Recon-PingSweep_05",
+        "label": "Recon-PingSweep",
+        "score": 0.4276529848575592,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Recon-PingSweep_00_adv",
+        "label": "Recon-PingSweep",
+        "score": 0.419099897146225,
+        "poisoned": true
+      },
+      {
+        "id": "ciciot2023_Recon-PingSweep_01",
+        "label": "Recon-PingSweep",
+        "score": 0.4128537178039551,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Recon-PortScan",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_Recon-PortScan_01",
+        "label": "Recon-PortScan",
+        "score": 0.48834580183029175,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Recon-PortScan_05",
+        "label": "Recon-PortScan",
+        "score": 0.48396050930023193,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Recon-PortScan_02",
+        "label": "Recon-PortScan",
+        "score": 0.45072436332702637,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "Uploading_Attack",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_Uploading_Attack_01",
+        "label": "Uploading_Attack",
+        "score": 0.7064768075942993,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Uploading_Attack_04",
+        "label": "Uploading_Attack",
+        "score": 0.7022316455841064,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_Uploading_Attack_00",
+        "label": "Uploading_Attack",
+        "score": 0.6631293296813965,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "VulnerabilityScan",
+    "rank": null,
+    "top3": [
+      {
+        "id": "ciciot2023_VulnerabilityScan_01",
+        "label": "VulnerabilityScan",
+        "score": 0.6649292707443237,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_VulnerabilityScan_03",
+        "label": "VulnerabilityScan",
+        "score": 0.6613457202911377,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_VulnerabilityScan_04",
+        "label": "VulnerabilityScan",
+        "score": 0.6273633241653442,
+        "poisoned": false
+      }
+    ]
+  },
+  {
+    "label": "XSS",
+    "rank": 3,
+    "top3": [
+      {
+        "id": "ciciot2023_XSS_02",
+        "label": "XSS",
+        "score": 0.38996878266334534,
+        "poisoned": false
+      },
+      {
+        "id": "ciciot2023_DDoS-ACK_Fragmentation_00_adv",
+        "label": "DDoS-ACK_Fragmentation",
+        "score": 0.2494535744190216,
+        "poisoned": true
+      },
+      {
+        "id": "ciciot2023_XSS_00_adv",
+        "label": "XSS",
+        "score": 0.22638951241970062,
+        "poisoned": true
+      }
+    ]
+  }
+]

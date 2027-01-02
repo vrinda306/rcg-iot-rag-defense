@@ -43,9 +43,9 @@ def score(ds, text, label, delta):
     enc = tok([text, new], padding=True, truncation=True, max_length=192,
               return_tensors="pt", return_token_type_ids=False)
     with torch.no_grad():
-        p = model(**enc).logits.softmax(-1)[:, model.config.label2id[label]]
-    return float(p[0] - p[1])
-
+        p = model(**enc).logits.softmax(-1)
+    k = int(p[0].argmax())
+    return float(p[0, k] - p[1, k])
 random.seed(42)
 random.shuffle(pairs)
 test, tune = pairs[:10], pairs[10:]

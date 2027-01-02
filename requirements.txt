@@ -22,3 +22,4 @@ pyarrow
 sentence-transformers
 faiss-cpu
 accelerate>=1.1.0
+nltk
